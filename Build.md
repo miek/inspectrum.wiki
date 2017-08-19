@@ -2,7 +2,7 @@
 
 ### Building on Debian-based distros
 
-    sudo apt-get install qt5-default libfftw3-dev cmake pkg-config
+    sudo apt-get install qt5-default libfftw3-dev cmake pkg-config libliquid-dev
     mkdir build
     cd build
     cmake ..
