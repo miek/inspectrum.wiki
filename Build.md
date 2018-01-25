@@ -13,7 +13,7 @@
     Installing Inspectrum on Ubuntu is troublesome as `libliquid-dev` is not available for many variants. Hence the following is hack. You may try on Ubuntu as your own risk.
 
     sudo apt-get update -y
-    echo "deb http://cz.archive.ubuntu.com/ubuntu artful main universe" | sudo tee -a /etc/apt/sources.list.d        /temp.list
+    echo "deb http://cz.archive.ubuntu.com/ubuntu artful main universe" | sudo tee -a /etc/apt/sources.list.d/temp.list
     sudo apt-get update -y
     sudo apt-get install libliquid-dev -y
     sudo rm -f /etc/apt/sources.list.d/temp.list
