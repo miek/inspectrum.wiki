@@ -29,7 +29,7 @@
 
 ### Building on Ubuntu 16.04 Xenial
     #install the dependencies
-  `  sudo apt-get update`
+    `sudo apt-get update`
     `sudo apt-get install qt5-default libfftw3-dev cmake pkg-config`
     `#Install libliquid1d and libliquid1d-dev from Artful manually by extracting them directly`
     `cd ~/Downloads`
@@ -43,10 +43,9 @@
     `sudo cp -ar usr/include/liquid /usr/include/`
 
      #Install necessary tools for compilation
-     sudo apt-get install build-essential git
+     `sudo apt-get install build-essential git`
 
     #Clone repository and compile the program
-
     `cd ~/Downloads`
     `git clone https://github.com/miek/inspectrum.git`
     `cd inspectrum`
