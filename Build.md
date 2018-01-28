@@ -10,7 +10,7 @@
     sudo make install
 
 ### Building on Linux Mint 18.03
-    Installing Inspectrum on Ubuntu is troublesome as `libliquid-dev` is not available for many variants. Hence the following is hack. You may try on Ubuntu as your own risk.
+    Installing Inspectrum on Mint 18.03 is troublesome as `libliquid-dev` is not available for many variants. Hence the following is hack. You may try on Ubuntu as your own risk.
 
     sudo apt-get update -y
     echo "deb http://cz.archive.ubuntu.com/ubuntu artful main universe" | sudo tee -a /etc/apt/sources.list.d/temp.list
@@ -26,6 +26,39 @@
     cmake ..
     make
     sudo make install
+
+### Building on Ubuntu 16.04 Xenial
+    #install the dependencies
+  `  sudo apt-get update`
+    `sudo apt-get install qt5-default libfftw3-dev cmake pkg-config`
+    `#Install libliquid1d and libliquid1d-dev from Artful manually by extracting them directly`
+    `cd ~/Downloads`
+    `wget http://mirrors.kernel.org/ubuntu/pool/universe/l/liquid-dsp/libliquid1d_1.3.0-1_amd64.deb`
+    `dpkg -x libliquid1d_1.3.0-1_amd64.deb .`
+
+    `wget http://mirrors.kernel.org/ubuntu/pool/universe/l/liquid-dsp/libliquid-dev_1.3.0-1_amd64.deb`
+    `dpkg -x libliquid-dev_1.3.0-1_amd64.deb .`
+
+    `sudo cp  usr/lib/x86_64-linux-gnu/libliquid.* /usr/lib/x86_64-linux-gnu/`
+    `sudo cp -ar usr/include/liquid /usr/include/`
+
+     #Install necessary tools for compilation
+     sudo apt-get install build-essential git
+
+    #Clone repository and compile the program
+
+    `cd ~/Downloads`
+    `git clone https://github.com/miek/inspectrum.git`
+    `cd inspectrum`
+    `mkdir build`
+    `cd build`
+    `cmake ..`
+    `make`
+    `sudo make install `
+     #Note: For the last step (sudo make install) **checkinstall** can be used instead for more benefits. 
+
+
+
 
 ### Building on OSX - Homebrew
 
