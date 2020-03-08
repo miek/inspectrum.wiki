@@ -11,6 +11,21 @@
     make
     sudo make install
 
+### Building on Ubuntu 18.04 Bionic LTS
+```
+sudo apt-get update -y
+sudo apt-get install qt5-default libfftw3-dev cmake pkg-config libliquid-dev 
+sudo apt-get install build-essential git
+git clone https://github.com/miek/inspectrum.git
+cd inspectrum/
+mkdir build
+cd build/
+cmake ..
+make
+sudo make install
+```
+
+
 ### Building on Linux Mint 18.03
     Installing Inspectrum on Mint 18.03 is troublesome as `libliquid-dev` is not available for many variants. Hence the following is hack. You may try on Ubuntu as your own risk.
 
