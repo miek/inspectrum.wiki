@@ -1,5 +1,16 @@
 # Build instructions
 
+### Building on Fedora
+
+    sudo apt-get install fftw-devel cmake liquid-dsp-devel qt5 
+    git clone https://github.com/miek/inspectrum.git
+    cd inspectrum
+    mkdir build
+    cd build
+    cmake ..
+    make
+    sudo make install
+
 ### Building on Debian-based distros
 
     sudo apt-get install qt5-default libfftw3-dev cmake pkg-config libliquid-dev
