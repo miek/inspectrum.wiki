@@ -2,7 +2,7 @@
 
 ### Building on Fedora
 
-    sudo apt-get install fftw-devel cmake liquid-dsp-devel qt5 
+    sudo dnf install fftw-devel cmake liquid-dsp-devel qt5-qtbase-devel
     git clone https://github.com/miek/inspectrum.git
     cd inspectrum
     mkdir build
