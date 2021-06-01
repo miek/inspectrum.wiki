@@ -22,6 +22,20 @@
     make
     sudo make install
 
+### Building on Ubuntu 21.04 Hirsute
+```
+sudo apt-get update -y
+sudo apt-get install qtbase5-dev libfftw3-dev cmake pkg-config libliquid-dev 
+sudo apt-get install build-essential git
+git clone https://github.com/miek/inspectrum.git
+cd inspectrum/
+mkdir build
+cd build/
+cmake ..
+make
+sudo make install
+```
+
 ### Building on Ubuntu 18.04 Bionic LTS
 ```
 sudo apt-get update -y
