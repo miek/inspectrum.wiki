@@ -75,17 +75,17 @@ sudo make install
     sudo apt-get install qt5-default libfftw3-dev cmake pkg-config
     #Install libliquid1d and libliquid1d-dev from Artful manually by extracting them directly
     cd ~/Downloads
-    wget http://mirrors.kernel.org/ubuntu/pool/universe/l/liquid-dsp/libliquid1d_1.3.0-1_amd64.deb
-    dpkg -x libliquid1d_1.3.0-1_amd64.deb
+    wget http://mirrors.kernel.org/ubuntu/pool/universe/l/liquid-dsp/libliquid1d_1.3.1-1_amd64.deb
+    dpkg -x libliquid1d_1.3.1-1_amd64.deb .
 
-    wget http://mirrors.kernel.org/ubuntu/pool/universe/l/liquid-dsp/libliquid-dev_1.3.0-1_amd64.deb
-    dpkg -x libliquid-dev_1.3.0-1_amd64.deb
+    wget http://mirrors.kernel.org/ubuntu/pool/universe/l/liquid-dsp/libliquid-dev_1.3.1-1_amd64.deb
+    dpkg -x libliquid-dev_1.3.1-1_amd64.deb .
 
     sudo cp  usr/lib/x86_64-linux-gnu/libliquid.* /usr/lib/x86_64-linux-gnu/
     sudo cp -ar usr/include/liquid /usr/include/
 
-     #Install necessary tools for compilation
-     sudo apt-get install build-essential git
+    #Install necessary tools for compilation
+    sudo apt-get install build-essential git
 
     #Clone repository and compile the program
     cd ~/Downloads
