@@ -8,7 +8,7 @@
     mkdir build
     cd build
     cmake ..
-    make
+    make -j4
     sudo make install
 
 ### Building on Debian-based distros
@@ -19,7 +19,7 @@
     mkdir build
     cd build
     cmake ..
-    make
+    make -j4
     sudo make install
 
 ### Building on Ubuntu 21.04 Hirsute
@@ -32,7 +32,7 @@ cd inspectrum/
 mkdir build
 cd build/
 cmake ..
-make
+make -j4
 sudo make install
 ```
 
@@ -46,7 +46,7 @@ cd inspectrum/
 mkdir build
 cd build/
 cmake ..
-make
+make -j4
 sudo make install
 ```
 
